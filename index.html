@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Neurox - Strategic Clarity</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script src="js/tailwind.config.js"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&amp;family=Playfair+Display:wght@400;500;600;700;800;900&amp;display=swap"
+        rel="stylesheet" />
+    <link href="css/styles.css" rel="stylesheet" />
+</head>
+
+<body
+    class="bg-background-dark text-text-main font-sans antialiased overflow-x-hidden selection:bg-primary selection:text-white">
+    <nav class="sticky top-0 z-50 w-full border-b border-white/5 bg-background-dark/80 backdrop-blur-md">
+        <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex items-center gap-3">
+                    <div class="flex items-center gap-2">
+                        <span class="material-symbols-outlined text-white text-3xl">hub</span>
+                        <span class="text-2xl font-light tracking-tight text-white">neurox</span>
+                    </div>
+                </div>
+                <div class="hidden md:flex items-center gap-8">
+                    <a class="text-sm font-medium text-text-muted hover:text-white transition-colors"
+                        href="#">Product</a>
+                    <a class="text-sm font-medium text-text-muted hover:text-white transition-colors"
+                        href="#">Pricing</a>
+                    <a class="text-sm font-medium text-text-muted hover:text-white transition-colors" href="#">Docs</a>
+                </div>
+                <div>
+                    <button
+                        class="bg-white text-black hover:bg-gray-200 text-sm font-medium py-2 px-6 rounded-full transition-colors">
+                        Start Free
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <header class="relative pt-20 pb-16 lg:pt-32 lg:pb-24 bg-background-dark overflow-hidden">
+        <div id="aurora-container" class="absolute top-0 left-0 w-full h-full pointer-events-none opacity-60 z-0"></div>
+        <div id="hero-pattern"
+            class="absolute inset-0 w-full h-full pointer-events-none z-[1] opacity-30 mix-blend-overlay"></div>
+        <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
+                <div class="flex-1 text-center lg:text-left">
+                    <h1
+                        class="text-5xl sm:text-7xl font-display font-light tracking-tight text-white leading-[1.1] mb-8 fade-up">
+                        Unlock Strategic Clarity.
+                    </h1>
+                    <p
+                        class="text-lg sm:text-xl text-text-muted mb-10 max-w-2xl mx-auto lg:mx-0 leading-relaxed font-sans font-light fade-up stagger-delay-1">
+                        AI-driven insights to debug your product strategy in seconds. Turn raw analytics into clear,
+                        actionable decisions.
+                    </p>
+                    <div
+                        class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 fade-up stagger-delay-2">
+                        <button
+                            class="w-full sm:w-auto bg-white text-black hover:bg-gray-200 text-base font-medium h-14 px-8 rounded-full transition-all flex items-center justify-center gap-2">
+                            Start Free
+                            <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+                        </button>
+                        <a class="w-full sm:w-auto text-text-muted hover:text-white font-medium transition-colors flex items-center justify-center gap-2 h-14 px-6 border border-white/10 rounded-full hover:bg-white/5"
+                            href="#">
+                            <span class="material-symbols-outlined text-[20px]">play_circle</span>
+                            Watch Demo
+                        </a>
+                    </div>
+                    <div class="mt-10 flex items-center justify-center lg:justify-start gap-4 text-sm text-text-muted">
+                        <div class="flex -space-x-3">
+                            <div class="size-10 rounded-full border-2 border-background-dark bg-gray-800 bg-cover"
+                                style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDx2SrCZF0sdbdMaaUQBytxsQ0uySTt-EO1kdr_wlGAaIq8gvKyxN_VKluwEGH1GA6GBbBsLoz4gzJcbfWg8ELeI3Ev9kBpyE-treZ_TgD4VRAiaV1wYfS7jq658KUsgfnMbfxr0SiMEpyvDirgxdnjGB_sOjxzA5cfKNRXjINuML5GQ6y5ICrsiuEq18QmXwYzmgtAdriBJcXjrwbbvWr4RORnVtgso16SMQ-swDUcZR6zZ2Aa3kw5Yguz3tP8c_yQKLwu8DjoB4uE')">
+                            </div>
+                            <div class="size-10 rounded-full border-2 border-background-dark bg-gray-800 bg-cover"
+                                style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBwqvLjMMDl3MCxIYpk3GPHD8GKQrED1TiDk8McooAxyPVDkv7mWVoIGuE5TGX8sQbgJ_fnFeJ-KMDOuQVdV-c_FOf4wm4RWZ9URdSvO2YIS6oTEiXCWDg0AVlQnkKRfEJo6YaLzWcnHVTDXZn70Xa_TkTpDxoEa8oA4HzmpOHzsysxUISwsUyPsQjGS50X93VQd4LBvP2zCxI_k5q7XjvVIH9m8X5RF0Z34C_e6oyR8KvJJPhG0H6MlTfZGwc2bfaN3uzjne9yBVJ_')">
+                            </div>
+                            <div class="size-10 rounded-full border-2 border-background-dark bg-gray-800 bg-cover"
+                                style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC9JWrZU-GHIG4pgnpjjkgXgdgmMGNahw5vf4bhkP_6XCFU-p4VVtFb0L4VUtYnPrWlbGrodrUG_MyxnOCv63Qzd38gxh95gWqgk9gYEKLrGSW_4NsTm3gpGka4tA97b7YnAYXaJrs-PXvLmlMuEHpygnR2wmY3NDTdT0cXtF4YU4Gtjt8pEzMGcZIg4czffEomy_zESsnndnykzechTwAAKHyk4kTw6EHrCAczT1_uGNL1i4ggxxjdgM9wgRHNwQWXKvMj3FNNnHEa')">
+                            </div>
+                        </div>
+                        <p class="font-light tracking-wide uppercase text-xs">Trusted by 500+ Product Teams</p>
+                    </div>
+                </div>
+                <div class="flex-1 w-full max-w-[640px] lg:max-w-none fade-in stagger-delay-3">
+                    <div class="relative group card-3d">
+                        <div
+                            class="absolute -inset-1 bg-gradient-to-r from-primary to-primary-dark rounded-3xl blur-2xl opacity-20 group-hover:opacity-30 transition duration-1000">
+                        </div>
+                        <div
+                            class="relative rounded-3xl bg-surface border border-white/10 shadow-2xl overflow-hidden aspect-[4/3] lg:aspect-[16/10]">
+                            <div class="absolute inset-0 bg-cover bg-center opacity-90"
+                                style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBJaKJq5vludxL2MuydNaBijYdPZmTxsQhfDlgTCuDl7QkoCyii39dhU36JPFPxHuonwVadDvPgBOTPhiUZlI10nM153x7D2GE9vusr37VHIVR8vn2S_owdmgqUKVYQRqq-0vgnLxRR1mGQW9bDrfB8OyDmNdXIqSXa91_4nAbJP2n5IRrAVcmYuCXLbi2aRezq2ZppUfXnnsGuhWEX4U4QEijvzQdgHp2WZZlDJNNQ_jufDSzmdz9p2h6R0Xx-3omq-fkraHHuA7or'); mix-blend-mode: luminosity;">
+                            </div>
+                            <div
+                                class="absolute inset-0 bg-gradient-to-t from-background-dark/80 via-transparent to-transparent">
+                            </div>
+                            <div
+                                class="absolute bottom-6 left-6 right-6 bg-[#1a1a1a]/90 backdrop-blur-md p-5 rounded-2xl border border-white/5 flex items-start gap-4 shadow-xl">
+                                <div
+                                    class="size-10 rounded-full bg-primary/20 flex items-center justify-center text-primary shrink-0">
+                                    <span class="material-symbols-outlined">auto_awesome</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-sans font-semibold text-sm text-white">Strategic Insight</h4>
+                                    <p class="text-xs text-text-muted mt-1 font-sans font-light">Detected 15% drop in
+                                        retention due to new onboarding flow. Strategic course correction advised.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <div class="py-10 border-y border-white/5 bg-background-dark-offset/50">
+        <div class="max-w-[1280px] mx-auto px-4">
+            <p class="text-center text-xs font-bold tracking-[0.2em] text-text-muted/60 uppercase mb-8">Powering
+                next-gen product teams at</p>
+            <div
+                class="flex flex-wrap justify-center items-center gap-8 md:gap-20 opacity-40 grayscale hover:grayscale-0 transition-all duration-700">
+                <div class="flex items-center gap-2 text-xl font-display font-bold text-white"><span
+                        class="material-symbols-outlined">diamond</span> Acme Corp</div>
+                <div class="flex items-center gap-2 text-xl font-display font-bold text-white"><span
+                        class="material-symbols-outlined">bolt</span> Volter</div>
+                <div class="flex items-center gap-2 text-xl font-display font-bold text-white"><span
+                        class="material-symbols-outlined">rocket_launch</span> Stratos</div>
+                <div class="flex items-center gap-2 text-xl font-display font-bold text-white"><span
+                        class="material-symbols-outlined">layers</span> Stacked</div>
+                <div class="flex items-center gap-2 text-xl font-display font-bold text-white"><span
+                        class="material-symbols-outlined">public</span> Globex</div>
+            </div>
+        </div>
+    </div>
+    <section class="py-32 bg-background-dark relative overflow-hidden">
+        <!-- New Background for Problem Section -->
+        <div class="absolute inset-0 bg-[#0a0a0a]"></div>
+        <div
+            class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[600px] bg-primary/20 rounded-full blur-[120px] opacity-30 pointer-events-none mix-blend-screen">
+        </div>
+
+        <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-20">
+                <h2 class="text-3xl md:text-5xl font-display font-light text-white mb-6">The Problem: <span
+                        class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-[#7cff67]">Overwhelmed by
+                        Data</span></h2>
+                <p class="text-lg text-text-muted font-sans font-light">You have terabytes of data, but zero answers.
+                    The signal is lost in the noise, hindering thoughtful decision-making.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="group relative rounded-3xl overflow-hidden fade-up">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-br from-primary/10 to-transparent opacity-50 group-hover:opacity-100 transition duration-500">
+                    </div>
+                    <div class="absolute inset-[1px] bg-background-dark/90 rounded-[23px] backdrop-blur-xl"></div>
+                    <div class="relative p-10 flex flex-col items-center h-full text-center">
+                        <div
+                            class="size-20 rounded-full bg-gradient-to-br from-primary via-primary-dark to-black p-[1px] mb-6 shadow-lg shadow-primary/20">
+                            <div class="w-full h-full rounded-full bg-background-dark flex items-center justify-center">
+                                <span class="material-symbols-outlined text-3xl text-primary-light">database</span>
+                            </div>
+                        </div>
+                        <h3 class="font-sans font-semibold text-xl text-white mb-3">Raw Data</h3>
+                        <p class="text-sm text-text-muted font-sans font-light leading-relaxed">Logs, events, and
+                            metrics piling up without contextual insight. A purely quantitative swamp.</p>
+                    </div>
+                </div>
+
+                <!-- Card 2 (Highlight) -->
+                <div
+                    class="group relative rounded-3xl overflow-hidden fade-up stagger-delay-1 transform md:-translate-y-4">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-br from-primary via-[#00ffcc] to-primary blur-md opacity-40 group-hover:opacity-60 transition duration-500">
+                    </div>
+                    <div class="absolute inset-[1px] bg-background-dark/80 rounded-[23px] backdrop-blur-xl"></div>
+                    <div class="relative p-10 flex flex-col items-center h-full text-center">
+                        <div class="absolute top-4 right-4 animate-pulse">
+                            <span
+                                class="px-3 py-1 bg-primary/20 text-primary border border-primary/30 rounded-full text-[10px] font-bold uppercase tracking-wider">Major
+                                Pain</span>
+                        </div>
+                        <div
+                            class="size-24 rounded-full bg-gradient-to-br from-[#7cff67] to-primary p-[2px] mb-6 shadow-[0_0_30px_rgba(0,127,112,0.4)]">
+                            <div class="w-full h-full rounded-full bg-background-dark flex items-center justify-center">
+                                <span class="material-symbols-outlined text-4xl text-white">grain</span>
+                            </div>
+                        </div>
+                        <h3 class="font-sans font-bold text-2xl text-white mb-3">Data Overload</h3>
+                        <p class="text-sm text-text-muted font-sans font-light leading-relaxed">Contradictory signals
+                            and dashboard saturation obscure true trends, leading to analysis paralysis.</p>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="group relative rounded-3xl overflow-hidden fade-up stagger-delay-2">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-br from-primary/10 to-transparent opacity-50 group-hover:opacity-100 transition duration-500">
+                    </div>
+                    <div class="absolute inset-[1px] bg-background-dark/90 rounded-[23px] backdrop-blur-xl"></div>
+                    <div class="relative p-10 flex flex-col items-center h-full text-center">
+                        <div
+                            class="size-20 rounded-full bg-gradient-to-br from-primary via-primary-dark to-black p-[1px] mb-6 shadow-lg shadow-primary/20">
+                            <div class="w-full h-full rounded-full bg-background-dark flex items-center justify-center">
+                                <span class="material-symbols-outlined text-3xl text-primary-light">question_mark</span>
+                            </div>
+                        </div>
+                        <h3 class="font-sans font-semibold text-xl text-white mb-3">Decision Paralysis</h3>
+                        <p class="text-sm text-text-muted font-sans font-light leading-relaxed">Delayed strategic
+                            choices and missed opportunities for long-term growth due to lack of clarity.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <div class="bg-background-dark py-24 px-4 border-y border-white/5 relative overflow-hidden">
+        <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-[0.03]">
+        </div>
+        <div class="max-w-[960px] mx-auto text-center relative z-10">
+            <h2 class="text-3xl md:text-6xl font-display font-light tracking-tight text-white mb-8 leading-tight">
+                Turn raw analytics into <br />
+                <span class="text-primary font-bold">actionable product decisions.</span>
+            </h2>
+            <p class="text-xl text-text-muted max-w-2xl mx-auto font-sans font-light leading-relaxed">
+                Neurox cuts through the noise. We identify exactly what's truly impacting user experience and provide
+                clear, strategic recommendations.
+            </p>
+        </div>
+    </div>
+    <section class="py-32 bg-background-dark relative overflow-hidden">
+        <div id="aurora-features" class="absolute inset-0 w-full h-full pointer-events-none z-0 opacity-30"></div>
+        <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="flex flex-col gap-4 mb-16">
+                <h2 class="text-4xl font-display font-light text-white">Why Neurox?</h2>
+                <p class="text-lg text-text-muted max-w-2xl font-sans font-light">Key benefits that drive precision,
+                    thoughtful decision-making, and long-term advantage.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Added fade-up via JS or manual classes -->
+                <div
+                    class="group p-8 rounded-3xl border border-white/5 bg-surface bg-card-gradient hover:border-primary/30 transition-all duration-300 hover:shadow-[0_0_20px_rgba(0,127,112,0.1)] fade-up card-3d">
+                    <div
+                        class="size-14 rounded-2xl bg-white/5 flex items-center justify-center text-white mb-6 group-hover:bg-primary group-hover:text-white transition-colors duration-300">
+                        <span class="material-symbols-outlined text-2xl">bug_report</span>
+                    </div>
+                    <h3 class="font-sans text-lg font-semibold text-white mb-3">Precision Debugging</h3>
+                    <p class="text-sm text-text-muted font-sans font-light leading-relaxed group-hover:text-gray-300">
+                        Pinpoint and address friction points with exactitude, improving user journeys swiftly.</p>
+                </div>
+                <div
+                    class="group p-8 rounded-3xl border border-white/5 bg-surface bg-card-gradient hover:border-primary/30 transition-all duration-300 hover:shadow-[0_0_20px_rgba(0,127,112,0.1)] fade-up stagger-delay-1 card-3d">
+                    <div
+                        class="size-14 rounded-2xl bg-white/5 flex items-center justify-center text-white mb-6 group-hover:bg-primary group-hover:text-white transition-colors duration-300">
+                        <span class="material-symbols-outlined text-2xl">insights</span>
+                    </div>
+                    <h3 class="font-sans text-lg font-semibold text-white mb-3">Thoughtful Feedback Analysis</h3>
+                    <p class="text-sm text-text-muted font-sans font-light leading-relaxed group-hover:text-gray-300">
+                        Gain deep, nuanced understanding of user sentiment through AI-driven qualitative analysis.</p>
+                </div>
+                <div
+                    class="group p-8 rounded-3xl border border-white/5 bg-surface bg-card-gradient hover:border-primary/30 transition-all duration-300 hover:shadow-[0_0_20px_rgba(0,127,112,0.1)] fade-up stagger-delay-2 card-3d">
+                    <div
+                        class="size-14 rounded-2xl bg-white/5 flex items-center justify-center text-white mb-6 group-hover:bg-primary group-hover:text-white transition-colors duration-300">
+                        <span class="material-symbols-outlined text-2xl">trending_down</span>
+                    </div>
+                    <h3 class="font-sans text-lg font-semibold text-white mb-3">Proactive Retention Strategy</h3>
+                    <p class="text-sm text-text-muted font-sans font-light leading-relaxed group-hover:text-gray-300">
+                        Anticipate churn and implement strategic interventions to secure long-term customer loyalty.</p>
+                </div>
+                <div
+                    class="group p-8 rounded-3xl border border-white/5 bg-surface bg-card-gradient hover:border-primary/30 transition-all duration-300 hover:shadow-[0_0_20px_rgba(0,127,112,0.1)] fade-up stagger-delay-3 card-3d">
+                    <div
+                        class="size-14 rounded-2xl bg-white/5 flex items-center justify-center text-white mb-6 group-hover:bg-primary group-hover:text-white transition-colors duration-300">
+                        <span class="material-symbols-outlined text-2xl">ads_click</span>
+                    </div>
+                    <h3 class="font-sans text-lg font-semibold text-white mb-3">Strategic Feature Prioritization</h3>
+                    <p class="text-sm text-text-muted font-sans font-light leading-relaxed group-hover:text-gray-300">
+                        Precisely measure the long-term impact of features, guiding strategic development for sustained
+                        growth.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="py-32 bg-background-dark-offset relative overflow-hidden">
+        <div class="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-white/10 to-transparent">
+        </div>
+        <div class="absolute bottom-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-white/10 to-transparent">
+        </div>
+        <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-20">
+                <h2 class="text-3xl font-display font-light text-white mb-4">From Data to Action with Precision</h2>
+                <p class="text-lg text-text-muted font-sans font-light">No complex setup. Neurox integrates seamlessly
+                    with your existing stack for immediate strategic advantage.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 relative">
+                <div class="hidden md:block absolute top-10 left-[16%] right-[16%] h-[2px] bg-[#2a2a2a] z-0">
+                    <div class="absolute top-0 left-0 h-full w-1/3 bg-gradient-to-r from-primary/50 to-primary/10">
+                    </div>
+                </div>
+                <div class="relative z-10 flex flex-col items-center text-center group">
+                    <div
+                        class="size-20 rounded-2xl bg-background-dark border border-white/10 shadow-lg flex items-center justify-center mb-8 group-hover:border-primary transition-colors duration-300">
+                        <span
+                            class="material-symbols-outlined text-3xl text-white group-hover:text-primary transition-colors">cable</span>
+                    </div>
+                    <h3 class="font-sans text-xl font-medium text-white mb-3">1. Integrate Data Seamlessly</h3>
+                    <p class="text-sm text-text-muted leading-relaxed max-w-xs font-sans font-light">One-click
+                        integration with Segment, Mixpanel, or your data warehouse for comprehensive insights.</p>
+                </div>
+                <div class="relative z-10 flex flex-col items-center text-center group">
+                    <div
+                        class="size-20 rounded-2xl bg-background-dark border border-white/10 shadow-lg flex items-center justify-center mb-8 group-hover:border-primary transition-colors duration-300">
+                        <span
+                            class="material-symbols-outlined text-3xl text-white group-hover:text-primary transition-colors">auto_awesome</span>
+                    </div>
+                    <h3 class="font-sans text-xl font-medium text-white mb-3">2. AI-Driven Strategic Analysis</h3>
+                    <p class="text-sm text-text-muted leading-relaxed max-w-xs font-sans font-light">Our advanced models
+                        meticulously scan millions of events to uncover precise anomalies and patterns automatically.
+                    </p>
+                </div>
+                <div class="relative z-10 flex flex-col items-center text-center group">
+                    <div
+                        class="size-20 rounded-2xl bg-background-dark border border-white/10 shadow-lg flex items-center justify-center mb-8 group-hover:border-primary transition-colors duration-300">
+                        <span
+                            class="material-symbols-outlined text-3xl text-white group-hover:text-primary transition-colors">check_circle</span>
+                    </div>
+                    <h3 class="font-sans text-xl font-medium text-white mb-3">3. Receive Actionable Insights</h3>
+                    <p class="text-sm text-text-muted leading-relaxed max-w-xs font-sans font-light">Get a prioritized
+                        list of clear fixes and strategic opportunities, delivered directly to Slack for informed
+                        action.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="py-32 bg-background-dark">
+        <div class="max-w-5xl mx-auto px-4">
+            <div
+                class="bg-gradient-to-br from-[#1a1a1a] to-[#101010] rounded-[2rem] p-10 md:p-16 text-center relative overflow-hidden border border-white/5">
+                <span
+                    class="material-symbols-outlined absolute top-10 left-10 text-8xl text-white/5 select-none -rotate-12">format_quote</span>
+                <div class="absolute top-0 right-0 w-64 h-64 bg-primary/5 rounded-full blur-3xl pointer-events-none">
+                </div>
+                <div class="relative z-10">
+                    <h3
+                        class="text-2xl md:text-4xl font-display font-light text-white mb-10 leading-snug tracking-tight">
+                        "Neurox offered unparalleled precision, guiding our team to make thoughtful decisions
+                        efficiently. We've shifted from debating <span class="text-primary font-normal">*what*</span>
+                        was happening to focusing on <span class="text-primary font-normal">*why*</span>, leading to a
+                        20% retention increase in just two months."
+                    </h3>
+                    <div class="flex flex-col items-center justify-center gap-4">
+                        <div class="size-16 rounded-full bg-cover bg-center border-2 border-primary/30"
+                            style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCsydnNSRjtfdL7kUeWErAub3BTEuc1wTX1pYRRuOnvMUjd15nkNMs5fxjE8uee92ZwK2mV1_7LcD-Lg-3e8PKxHbKRVRsTaTFbRBdkyc-oPBcFy2uwA03kGuKpU1I4QVlB04SQzvi3fFZQotXx4cs4xsTE-Rej7rJe47bX1zJlx4y4tpq2MGPII1O69xhBZjkD1ech7XZ7XVYUKJhHaVnpql16bcWlt5-O2jus_JpGvZEYlRMoGR7_DoyBi1LUBu-zk9TT-TmDEcaE')">
+                        </div>
+                        <div class="text-center">
+                            <p class="font-sans font-bold text-white text-lg">Sarah Jenkins</p>
+                            <p class="text-sm text-text-muted font-sans font-light uppercase tracking-wide">Head of
+                                Product @ TechFlow</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="py-24 bg-background-dark-offset/30 border-t border-white/5 relative overflow-hidden" id="pricing">
+        <div id="aurora-pricing" class="absolute inset-0 w-full h-full pointer-events-none z-0 opacity-25"></div>
+        <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-5xl font-display font-light text-white mb-6">Simple, Transparent Pricing
+                </h2>
+                <p class="text-lg text-text-muted justify-center">Free forever for individuals. Upgrade for teams.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Basic Plan -->
+                <div
+                    class="group relative bg-[#1a1a1a] rounded-3xl p-8 border border-white/5 hover:border-white/10 transition-all duration-300 flex flex-col">
+                    <div class="mb-4">
+                        <h3 class="text-xl font-medium text-white mb-2">Starter</h3>
+                        <div class="flex items-baseline gap-1">
+                            <span class="text-4xl font-bold text-white">$0</span>
+                            <span class="text-sm text-text-muted">/month</span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-text-muted mb-8 leading-relaxed">Perfect for individuals and small setups.
+                    </p>
+                    <ul class="space-y-4 mb-8 flex-1">
+                        <li class="flex items-center gap-3 text-sm text-text-muted">
+                            <span class="material-symbols-outlined text-primary text-lg">check</span> 1 Project
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-text-muted">
+                            <span class="material-symbols-outlined text-primary text-lg">check</span> 5,000 Events
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-text-muted">
+                            <span class="material-symbols-outlined text-primary text-lg">check</span> Basic Analytics
+                        </li>
+                    </ul>
+                    <button
+                        class="w-full py-3 rounded-full border border-white/10 text-white font-medium hover:bg-white hover:text-black transition-colors">Start
+                        Free</button>
+                    <!-- Glossy overlay -->
+                    <div
+                        class="absolute inset-0 rounded-3xl bg-gradient-to-br from-white/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none">
+                    </div>
+                </div>
+
+                <!-- Pro Plan (Popular) -->
+                <div
+                    class="group relative bg-[#1c1c1c] rounded-3xl p-8 border border-primary/30 shadow-[0_0_50px_rgba(0,127,112,0.1)] transition-all duration-300 flex flex-col transform md:-translate-y-4">
+                    <div class="absolute top-0 right-0 p-3">
+                        <span
+                            class="bg-primary/20 text-primary text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider border border-primary/20">Popular</span>
+                    </div>
+                    <div class="mb-4">
+                        <h3 class="text-xl font-medium text-white mb-2">Pro</h3>
+                        <div class="flex items-baseline gap-1">
+                            <span class="text-4xl font-bold text-white">$49</span>
+                            <span class="text-sm text-text-muted">/month</span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-text-muted mb-8 leading-relaxed">For growing teams needing clarity.</p>
+                    <ul class="space-y-4 mb-8 flex-1">
+                        <li class="flex items-center gap-3 text-sm text-white">
+                            <span class="material-symbols-outlined text-primary text-lg">check</span> 5 Projects
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-white">
+                            <span class="material-symbols-outlined text-primary text-lg">check</span> 100,000 Events
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-white">
+                            <span class="material-symbols-outlined text-primary text-lg">check</span> Advanced Analytics
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-white">
+                            <span class="material-symbols-outlined text-primary text-lg">check</span> Team Members
+                        </li>
+                    </ul>
+                    <button
+                        class="w-full py-3 rounded-full bg-primary text-white font-medium hover:bg-primary-dark transition-colors shadow-lg shadow-primary/25">Subscribe
+                        Now</button>
+                </div>
+
+                <!-- Enterprise Plan -->
+                <div
+                    class="group relative bg-[#1a1a1a] rounded-3xl p-8 border border-white/5 hover:border-white/10 transition-all duration-300 flex flex-col">
+                    <div class="mb-4">
+                        <h3 class="text-xl font-medium text-white mb-2">Enterprise</h3>
+                        <div class="flex items-baseline gap-1">
+                            <span class="text-4xl font-bold text-white">$199</span>
+                            <span class="text-sm text-text-muted">/month</span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-text-muted mb-8 leading-relaxed">Scale with confidence and support.</p>
+                    <ul class="space-y-4 mb-8 flex-1">
+                        <li class="flex items-center gap-3 text-sm text-text-muted">
+                            <span class="material-symbols-outlined text-primary text-lg">check</span> Unlimited Projects
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-text-muted">
+                            <span class="material-symbols-outlined text-primary text-lg">check</span> Unlimited Events
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-text-muted">
+                            <span class="material-symbols-outlined text-primary text-lg">check</span> Custom Reports
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-text-muted">
+                            <span class="material-symbols-outlined text-primary text-lg">check</span> Dedicated Support
+                        </li>
+                    </ul>
+                    <button
+                        class="w-full py-3 rounded-full border border-white/10 text-white font-medium hover:bg-white hover:text-black transition-colors">Contact
+                        Sales</button>
+                    <!-- Glossy overlay -->
+                    <div
+                        class="absolute inset-0 rounded-3xl bg-gradient-to-br from-white/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-background-dark">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6">
+            <h2 class="text-3xl font-display font-light text-center text-white mb-16">Frequently Asked Questions</h2>
+            <div class="space-y-4 faq-container">
+                <details
+                    class="group bg-surface rounded-xl border border-white/5 overflow-hidden transition-all duration-300 hover:border-white/10">
+                    <summary
+                        class="flex cursor-pointer items-center justify-between p-6 font-sans font-medium text-white hover:bg-white/5 transition-colors select-none">
+                        How long does integration take?
+                        <span
+                            class="material-symbols-outlined transition-transform duration-300 group-open:rotate-180 text-primary">expand_more</span>
+                    </summary>
+                    <div class="faq-content text-text-muted font-sans font-light leading-relaxed">
+                        <div class="px-6 pb-6">
+                            Most teams are up and running in less than 15 minutes. We connect directly to your existing
+                            data sources (Segment, Amplitude, Mixpanel, etc.) via API keys.
+                        </div>
+                    </div>
+                </details>
+                <details
+                    class="group bg-surface rounded-xl border border-white/5 overflow-hidden transition-all duration-300 hover:border-white/10">
+                    <summary
+                        class="flex cursor-pointer items-center justify-between p-6 font-sans font-medium text-white hover:bg-white/5 transition-colors select-none">
+                        Is my data secure?
+                        <span
+                            class="material-symbols-outlined transition-transform duration-300 group-open:rotate-180 text-primary">expand_more</span>
+                    </summary>
+                    <div class="faq-content text-text-muted font-sans font-light leading-relaxed">
+                        <div class="px-6 pb-6">
+                            Absolutely. We are SOC 2 Type II compliant. We process data in transit and do not store PII
+                            unless explicitly configured.
+                        </div>
+                    </div>
+                </details>
+                <details
+                    class="group bg-surface rounded-xl border border-white/5 overflow-hidden transition-all duration-300 hover:border-white/10">
+                    <summary
+                        class="flex cursor-pointer items-center justify-between p-6 font-sans font-medium text-white hover:bg-white/5 transition-colors select-none">
+                        Do you offer a free trial?
+                        <span
+                            class="material-symbols-outlined transition-transform duration-300 group-open:rotate-180 text-primary">expand_more</span>
+                    </summary>
+                    <div class="faq-content text-text-muted font-sans font-light leading-relaxed">
+                        <div class="px-6 pb-6">
+                            Yes! The "Start Free" plan gives you full access to features for up to 10,000 monthly
+                            tracked users. No credit card required.
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+    </section>
+    <section class="py-24 px-4 bg-background-dark">
+        <div class="max-w-5xl mx-auto rounded-[2.5rem] p-10 md:p-20 text-center relative overflow-hidden group">
+            <div class="absolute inset-0 bg-[#151515] border border-white/10 rounded-[2.5rem]"></div>
+            <div class="absolute inset-0 bg-gradient-to-r from-primary/10 via-transparent to-primary/5 opacity-50">
+            </div>
+            <div
+                class="absolute top-0 left-1/2 -translate-x-1/2 size-[400px] bg-primary rounded-full opacity-10 blur-[100px]">
+            </div>
+            <div class="relative z-10">
+                <h2 class="text-4xl md:text-6xl font-display font-light text-white mb-6 tracking-tight">Ready to clarify
+                    your <span class="text-primary font-normal">product vision?</span></h2>
+                <p class="text-text-muted text-lg md:text-xl max-w-2xl mx-auto mb-12 font-sans font-light">Join 500+
+                    product teams shipping faster with Neurox.</p>
+                <div class="flex flex-col sm:flex-row gap-6 justify-center">
+                    <button
+                        class="bg-white text-black hover:bg-gray-200 text-base font-bold h-14 px-10 rounded-full transition-colors shadow-lg shadow-white/10">
+                        Get Started for Free
+                    </button>
+                    <button
+                        class="bg-transparent hover:bg-white/5 text-white border border-white/20 text-base font-bold h-14 px-10 rounded-full transition-colors backdrop-blur-sm">
+                        Contact Sales
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="bg-background-dark border-t border-white/10 pt-20 pb-12">
+        <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-12 mb-16">
+                <div class="col-span-2 md:col-span-1">
+                    <div class="flex items-center gap-2 mb-6">
+                        <span class="material-symbols-outlined text-white text-2xl">hub</span>
+                        <span class="text-xl font-light tracking-tight text-white">neurox</span>
+                    </div>
+                    <p class="text-sm text-text-muted mb-6 font-sans font-light">Debugging product strategy for the
+                        modern web.</p>
+                </div>
+                <div>
+                    <h4 class="font-sans font-bold text-white mb-6 text-sm uppercase tracking-wider">Product</h4>
+                    <ul class="space-y-4 text-sm text-text-muted font-sans font-light">
+                        <li><a class="hover:text-white transition-colors" href="#">Features</a></li>
+                        <li><a class="hover:text-white transition-colors" href="#">Integrations</a></li>
+                        <li><a class="hover:text-white transition-colors" href="#">Pricing</a></li>
+                        <li><a class="hover:text-white transition-colors" href="#">Changelog</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-sans font-bold text-white mb-6 text-sm uppercase tracking-wider">Company</h4>
+                    <ul class="space-y-4 text-sm text-text-muted font-sans font-light">
+                        <li><a class="hover:text-white transition-colors" href="#">About</a></li>
+                        <li><a class="hover:text-white transition-colors" href="#">Blog</a></li>
+                        <li><a class="hover:text-white transition-colors" href="#">Careers</a></li>
+                        <li><a class="hover:text-white transition-colors" href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-sans font-bold text-white mb-6 text-sm uppercase tracking-wider">Legal</h4>
+                    <ul class="space-y-4 text-sm text-text-muted font-sans font-light">
+                        <li><a class="hover:text-white transition-colors" href="#">Privacy</a></li>
+                        <li><a class="hover:text-white transition-colors" href="#">Terms</a></li>
+                        <li><a class="hover:text-white transition-colors" href="#">Security</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-sm text-text-muted/60 font-sans font-light">© 2024 Neurox Inc. All rights reserved.</p>
+                <div class="flex gap-6">
+                    <a class="text-text-muted hover:text-white transition-colors" href="#">
+                        <span class="sr-only">Twitter</span>
+                        <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.713v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84">
+                            </path>
+                        </svg>
+                    </a>
+                    <a class="text-text-muted hover:text-white transition-colors" href="#">
+                        <span class="sr-only">GitHub</span>
+                        <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path clip-rule="evenodd"
+                                d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
+                                fill-rule="evenodd"></path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="js/aurora.js"></script>
+    <script type="module">
+        import { initAurora } from './js/aurora.js';
+        import { createBGPattern } from './js/bg-pattern.js';
+
+        document.addEventListener('DOMContentLoaded', () => {
+            // Hero Aurora
+            const containerHero = document.getElementById('aurora-container');
+            if (containerHero) {
+                initAurora(containerHero, {
+                    colorStops: ['#007F70', '#8370c2', '#0b59f4'], // Jade/Emerald mixed with purple/blue
+                    amplitude: 1.2,
+                    blend: 0.8,
+                    speed: 0.5
+                });
+            }
+
+            // Hero Background Pattern
+            const containerPattern = document.getElementById('hero-pattern');
+            if (containerPattern) {
+                createBGPattern(containerPattern, {
+                    variant: 'grid',
+                    mask: 'fade-bottom',
+                    size: 40,
+                    fill: 'rgba(255, 255, 255, 0.1)',
+                    opacity: 0.4
+                });
+            }
+
+            // Problem Section Aurora (Strong, ominous but vibrant)
+            const containerProblem = document.getElementById('aurora-problem');
+            if (containerProblem) {
+                initAurora(containerProblem, {
+                    colorStops: ['#004d40', '#0f172a', '#007F70'], // Deep Teal / Dark Slate / Emerald
+                    amplitude: 1.5,
+                    blend: 0.6,
+                    speed: 0.4
+                });
+            }
+
+            // Features Section Aurora (Subtle, professional)
+            const containerFeatures = document.getElementById('aurora-features');
+            if (containerFeatures) {
+                initAurora(containerFeatures, {
+                    colorStops: ['#0f172a', '#007F70', '#312e81'], // Dark Blue / Emerald / Indigo
+                    amplitude: 1.0,
+                    blend: 0.7,
+                    speed: 0.3
+                });
+            }
+
+            // Pricing Section Aurora (Rich, premium)
+            const containerPricing = document.getElementById('aurora-pricing');
+            if (containerPricing) {
+                initAurora(containerPricing, {
+                    colorStops: ['#2e1065', '#007F70', '#000000'], // Deep Purple / Teal / Black
+                    amplitude: 1.1,
+                    blend: 0.85,
+                    speed: 0.4
+                });
+            }
+        });
+    </script>
+    <script src="js/animations.js"></script>
+</body>
+
+</html>
