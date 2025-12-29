@@ -1,6 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&family=Playfair+Display:wght@400;500;600;700;800;900&display=swap');
 
+/* Default Styles */
 details>summary {
     list-style: none;
 }
@@ -14,20 +15,35 @@ details>summary::-webkit-details-marker {
 }
 
 ::-webkit-scrollbar-track {
-    background: #1A1A1A;
+    background: #121212;
 }
 
 ::-webkit-scrollbar-thumb {
-    background: #555;
+    background: #333;
     border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-    background: #666;
+    background: #444;
 }
 
+/* User Provided Custom Styles */
 .glow-text {
-    text-shadow: 0 0 20px rgba(0, 127, 112, 0.3);
+    text-shadow: 0 0 25px rgba(0, 135, 122, 0.4);
+}
+
+.pricing-card-hover:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 40px -10px rgba(0, 135, 122, 0.15);
+}
+
+.gradient-blob {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(80px);
+    opacity: 0.4;
+    pointer-events: none;
+    z-index: 0;
 }
 
 /* Animation Utilities */
