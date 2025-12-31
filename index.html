@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Neurox - Deploy neural networks 10x faster. Build, train, and deploy ML models without infrastructure complexity.">
+    <title>Neurox - Neural Network Development That Actually Works</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <div class="logo-icon"></div><span>Neurox</span>
+            </a>
+            <div class="nav-links" id="nav-links">
+                <a href="#features" class="nav-link">Product</a>
+                <a href="#pricing" class="nav-link">Pricing</a>
+                <a href="#resources" class="nav-link">Resources</a>
+                <a href="#" class="nav-link">Login</a>
+            </div>
+            <a href="#cta" class="nav-cta">Get Started Free</a>
+            <button class="nav-toggle" id="nav-toggle"
+                aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+    <div class="mobile-menu" id="mobile-menu">
+        <a href="#features" class="mobile-link">Product</a>
+        <a href="#pricing" class="mobile-link">Pricing</a>
+        <a href="#resources" class="mobile-link">Resources</a>
+        <a href="#" class="mobile-link">Login</a>
+        <a href="#cta" class="mobile-cta">Get Started Free</a>
+    </div>
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="hero-gradient"></div>
+            <div class="hero-grid"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge scroll-reveal"><span class="badge-dot"></span>Now with GPU-accelerated training</div>
+            <h1 class="hero-title scroll-reveal">Neural Network Development<br><span class="gradient-text">That Actually
+                    Works</span></h1>
+            <p class="hero-subtitle scroll-reveal">Build, train, and deploy neural networks 10x faster without
+                infrastructure headaches or ML ops complexity.</p>
+            <div class="hero-ctas scroll-reveal">
+                <a href="#cta" class="btn btn-primary btn-large">Start Building Free<span class="btn-arrow"></span></a>
+                <a href="#how-it-works" class="btn btn-secondary btn-large">See How It Works</a>
+            </div>
+            <div class="hero-trust scroll-reveal">
+                <span class="trust-label">Trusted by teams at</span>
+                <div class="trust-logos">
+                    <span>Stripe</span><span>Notion</span><span>Figma</span><span>Linear</span><span>Vercel</span></div>
+            </div>
+        </div>
+        <div class="hero-visual scroll-reveal">
+            <div class="hero-window">
+                <div class="window-header">
+                    <div class="window-dots"><span></span><span></span><span></span></div><span>Neurox Dashboard</span>
+                </div>
+                <div class="window-content">
+                    <div class="dash-sidebar">
+                        <div class="dash-nav active"></div>
+                        <div class="dash-nav"></div>
+                        <div class="dash-nav"></div>
+                    </div>
+                    <div class="dash-main">
+                        <div class="dash-cards">
+                            <div class="dash-card">
+                                <div class="card-value">98.7%</div>
+                                <div class="card-label">Accuracy</div>
+                            </div>
+                            <div class="dash-card">
+                                <div class="card-value">2.3ms</div>
+                                <div class="card-label">Latency</div>
+                            </div>
+                            <div class="dash-card">
+                                <div class="card-value">1.2M</div>
+                                <div class="card-label">Predictions</div>
+                            </div>
+                        </div>
+                        <div class="dash-graph"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof -->
+    <section class="social-proof" id="social-proof">
+        <div class="container">
+            <div class="proof-stats scroll-reveal">
+                <div class="stat">
+                    <div class="stat-number" data-count="50000">0</div>
+                    <div class="stat-label">Models Deployed</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number" data-count="99.9">0</div><span class="stat-suffix">%</span>
+                    <div class="stat-label">Uptime SLA</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number" data-count="10">0</div><span class="stat-suffix">x</span>
+                    <div class="stat-label">Faster Deployment</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number" data-count="500">0</div><span class="stat-suffix">+</span>
+                    <div class="stat-label">Enterprise Teams</div>
+                </div>
+            </div>
+            <div class="proof-quotes scroll-reveal">
+                <div class="quote-card">
+                    <p>"Cut our model deployment time from weeks to hours."</p>
+                    <div class="quote-author"><span class="avatar">SC</span>
+                        <div><strong>Sarah Chen</strong><span>ML Lead, TechCorp</span></div>
+                    </div>
+                </div>
+                <div class="quote-card">
+                    <p>"Finally, infrastructure that gets out of our way."</p>
+                    <div class="quote-author"><span class="avatar">MR</span>
+                        <div><strong>Marcus Rodriguez</strong><span>VP Engineering, DataFlow</span></div>
+                    </div>
+                </div>
+                <div class="quote-card">
+                    <p>"The monitoring saved us from three production incidents."</p>
+                    <div class="quote-author"><span class="avatar">EK</span>
+                        <div><strong>Emily Kowalski</strong><span>CTO, Inference AI</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits -->
+    <section class="benefits" id="benefits">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <h2>Focus on models, not infrastructure</h2>
+                <p>Stop wrestling with deployment pipelines. Start shipping production-ready models.</p>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card scroll-reveal">
+                    <div class="benefit-icon deploy-icon"></div>
+                    <h3>Deploy Models in Hours, Not Weeks</h3>
+                    <p>Stop waiting for infrastructure teams. Neurox automates the entire deployment pipeline so your
+                        models go to production the same day.</p>
+                    <div class="benefit-stat"><span class="stat-val">85%</span><span>reduction in deployment time</span>
+                    </div>
+                </div>
+                <div class="benefit-card scroll-reveal">
+                    <div class="benefit-icon scale-icon"></div>
+                    <h3>Scale Without the Nightmare</h3>
+                    <p>Auto-scaling that actually works. Your models handle traffic spikes seamlessly while you focus on
+                        improving accuracy.</p>
+                    <div class="benefit-stat"><span class="stat-val">99.9%</span><span>uptime guaranteed</span></div>
+                </div>
+                <div class="benefit-card scroll-reveal">
+                    <div class="benefit-icon team-icon"></div>
+                    <h3>Team Collaboration Built In</h3>
+                    <p>Shared model registry, version control, and real-time collaboration. Your entire team stays in
+                        sync.</p>
+                    <div class="benefit-stat"><span class="stat-val">3x</span><span>faster team velocity</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <h2>Everything you need to ship ML</h2>
+                <p>Powerful capabilities, elegantly simple to use.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card scroll-reveal">
+                    <div class="feature-icon"></div>
+                    <h4>One-Click Deployment</h4>
+                    <p>Deploy trained models to production with a single click.</p>
+                </div>
+                <div class="feature-card scroll-reveal">
+                    <div class="feature-icon"></div>
+                    <h4>Distributed Training</h4>
+                    <p>Train across multiple GPUs automatically. 10x faster iterations.</p>
+                </div>
+                <div class="feature-card scroll-reveal">
+                    <div class="feature-icon"></div>
+                    <h4>Real-time Monitoring</h4>
+                    <p>Track model performance in production. Catch issues early.</p>
+                </div>
+                <div class="feature-card scroll-reveal">
+                    <div class="feature-icon"></div>
+                    <h4>Team Collaboration</h4>
+                    <p>Shared model registry and versioning. Everyone stays in sync.</p>
+                </div>
+                <div class="feature-card scroll-reveal">
+                    <div class="feature-icon"></div>
+                    <h4>REST APIs & SDKs</h4>
+                    <p>Works with your existing stack. Python, JavaScript, Go.</p>
+                </div>
+                <div class="feature-card scroll-reveal">
+                    <div class="feature-icon"></div>
+                    <h4>Enterprise Security</h4>
+                    <p>SOC 2 Type II certified. Pass security reviews faster.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <h2>From zero to production in minutes</h2>
+                <p>Three simple steps to deploy your first model.</p>
+            </div>
+            <div class="steps">
+                <div class="step scroll-reveal">
+                    <div class="step-num">01</div>
+                    <div class="step-content">
+                        <h3>Connect Your Data</h3>
+                        <p>Import datasets from S3, GCS, Azure, or local storage.</p>
+                        <div class="step-tags"><span>S3</span><span>GCS</span><span>Azure</span></div>
+                    </div>
+                    <div class="step-visual">
+                        <div class="step-demo connect-demo"></div>
+                    </div>
+                </div>
+                <div class="step scroll-reveal">
+                    <div class="step-num">02</div>
+                    <div class="step-content">
+                        <h3>Build & Train Models</h3>
+                        <p>Use pre-built architectures or custom models. No code required.</p>
+                        <div class="step-tags"><span>PyTorch</span><span>TensorFlow</span><span>JAX</span></div>
+                    </div>
+                    <div class="step-visual">
+                        <div class="step-demo train-demo"></div>
+                    </div>
+                </div>
+                <div class="step scroll-reveal">
+                    <div class="step-num">03</div>
+                    <div class="step-content">
+                        <h3>Deploy to Production</h3>
+                        <p>One-click deployment with automatic scaling. Live in minutes.</p>
+                        <div class="step-tags"><span>Auto-scaling</span><span>99.9% SLA</span></div>
+                    </div>
+                    <div class="step-visual">
+                        <div class="step-demo deploy-demo"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <h2>Trusted by ML teams worldwide</h2>
+                <p>See how leading companies ship faster with Neurox.</p>
+            </div>
+            <div class="testimonial-grid">
+                <div class="testimonial-card featured scroll-reveal">
+                    <div class="company-logo">DataCo</div>
+                    <h3>DataCo achieved 85% faster deployment</h3>
+                    <div class="testimonial-results">
+                        <div class="result"><span class="result-val">85%</span><span>Faster deploys</span></div>
+                        <div class="result"><span class="result-val">40hrs</span><span>Saved weekly</span></div>
+                        <div class="result"><span class="result-val">$120K</span><span>Annual savings</span></div>
+                    </div>
+                    <blockquote>"We went from dreading deployments to doing them daily."</blockquote>
+                    <div class="testimonial-author"><span class="avatar">JM</span>
+                        <div><strong>James Mitchell</strong><span>Head of ML, DataCo</span></div>
+                    </div>
+                </div>
+                <div class="testimonial-card scroll-reveal">
+                    <div class="company-logo">Inference AI</div>
+                    <blockquote>"The monitoring prevented three production incidents last quarter."</blockquote>
+                    <div class="testimonial-author"><span class="avatar">EK</span>
+                        <div><strong>Emily Kowalski</strong><span>CTO, Inference AI</span></div>
+                    </div>
+                </div>
+                <div class="testimonial-card scroll-reveal">
+                    <div class="company-logo">NeuralPath</div>
+                    <blockquote>"Our team velocity tripled. Engineers focus on models, not infra."</blockquote>
+                    <div class="testimonial-author"><span class="avatar">AK</span>
+                        <div><strong>Alex Kim</strong><span>VP Engineering, NeuralPath</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <h2>Simple, transparent pricing</h2>
+                <p>Start free, scale as you grow. No hidden fees.</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card scroll-reveal">
+                    <h3>Starter</h3>
+                    <div class="price"><span class="amount">$0</span><span class="period">/month</span></div>
+                    <p>Perfect for learning</p>
+                    <ul>
+                        <li>3 models</li>
+                        <li>10K predictions/month</li>
+                        <li>Community support</li>
+                        <li>Basic monitoring</li>
+                    </ul><a href="#cta" class="btn btn-secondary">Get Started Free</a>
+                </div>
+                <div class="pricing-card popular scroll-reveal">
+                    <div class="popular-badge">Most Popular</div>
+                    <h3>Pro</h3>
+                    <div class="price"><span class="amount">$99</span><span class="period">/month</span></div>
+                    <p>For production teams</p>
+                    <ul>
+                        <li>Unlimited models</li>
+                        <li>1M predictions/month</li>
+                        <li>Priority support</li>
+                        <li>Advanced monitoring</li>
+                        <li>Team collaboration</li>
+                        <li>API access</li>
+                    </ul><a href="#cta" class="btn btn-primary">Start Free Trial</a>
+                </div>
+                <div class="pricing-card scroll-reveal">
+                    <h3>Enterprise</h3>
+                    <div class="price"><span class="amount">Custom</span></div>
+                    <p>Large-scale deployments</p>
+                    <ul>
+                        <li>Everything in Pro</li>
+                        <li>Unlimited predictions</li>
+                        <li>Dedicated support</li>
+                        <li>SSO & SAML</li>
+                        <li>SLA guarantee</li>
+                        <li>Custom integrations</li>
+                    </ul><a href="#cta" class="btn btn-secondary">Contact Sales</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <h2>Frequently asked questions</h2>
+                <p>Everything you need to know to get started.</p>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item scroll-reveal"><button class="faq-q"><span>How long does it take to deploy my first
+                            model?</span><span class="faq-icon"></span></button>
+                    <div class="faq-a">
+                        <p>Most teams deploy their first model within 2 hours. Our quickstart guide walks you through
+                            everything.</p>
+                    </div>
+                </div>
+                <div class="faq-item scroll-reveal"><button class="faq-q"><span>Do I need DevOps expertise?</span><span
+                            class="faq-icon"></span></button>
+                    <div class="faq-a">
+                        <p>No. Neurox handles all infrastructure automatically. If you can write Python, you can deploy
+                            models.</p>
+                    </div>
+                </div>
+                <div class="faq-item scroll-reveal"><button class="faq-q"><span>What frameworks do you
+                            support?</span><span class="faq-icon"></span></button>
+                    <div class="faq-a">
+                        <p>PyTorch, TensorFlow, JAX, Scikit-learn, and ONNX out of the box.</p>
+                    </div>
+                </div>
+                <div class="faq-item scroll-reveal"><button class="faq-q"><span>What's included in the free
+                            tier?</span><span class="faq-icon"></span></button>
+                    <div class="faq-a">
+                        <p>3 models, 10K predictions/month, basic monitoring, and community support.</p>
+                    </div>
+                </div>
+                <div class="faq-item scroll-reveal"><button class="faq-q"><span>How do you handle data
+                            security?</span><span class="faq-icon"></span></button>
+                    <div class="faq-a">
+                        <p>SOC 2 Type II certified with enterprise-grade encryption at rest and in transit.</p>
+                    </div>
+                </div>
+                <div class="faq-item scroll-reveal"><button class="faq-q"><span>Can I cancel anytime?</span><span
+                            class="faq-icon"></span></button>
+                    <div class="faq-a">
+                        <p>Yes. No long-term contracts. Cancel anytime from your dashboard.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section" id="cta">
+        <div class="cta-bg"></div>
+        <div class="container">
+            <div class="cta-content scroll-reveal">
+                <h2>Start Building Smarter Neural Networks Today</h2>
+                <p>Join 5,000+ ML teams deploying production models faster. No credit card required.</p>
+                <div class="cta-buttons"><a href="#" class="btn btn-white btn-large">Get Started Free</a><a href="#"
+                        class="btn btn-ghost btn-large">Book a Demo</a></div>
+                <div class="cta-trust"><span>Free tier available</span><span>No credit card</span><span>2-minute
+                        setup</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="resources">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand"><a href="#" class="footer-logo">
+                        <div class="logo-icon"></div><span>Neurox</span>
+                    </a>
+                    <p>Built for ML teams who ship.</p>
+                    <div class="footer-social"><a href="#">X</a><a href="#">LI</a><a href="#">GH</a></div>
+                </div>
+                <div class="footer-col">
+                    <h4>Product</h4><a href="#">Features</a><a href="#">Pricing</a><a href="#">Integrations</a><a
+                        href="#">Changelog</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Resources</h4><a href="#">Documentation</a><a href="#">API Reference</a><a
+                        href="#">Tutorials</a><a href="#">Blog</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4><a href="#">About</a><a href="#">Careers</a><a href="#">Contact</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Security</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>2025 Neurox. All rights reserved.</p>
+                <div class="status"><span class="status-dot"></span>All systems operational</div>
+            </div>
+        </div>
+    </footer>
+    <script src="scripts.js"></script>
+</body>
+
+</html>
